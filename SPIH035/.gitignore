@@ -40,4 +40,6 @@ yarn-error.log*
 *.tsbuildinfo
 next-env.d.ts
 
-.vercel
+# internal agent/dev notes (not part of the project deliverable)
+AGENTS.md
+CLAUDE.md
