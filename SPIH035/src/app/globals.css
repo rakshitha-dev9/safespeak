@@ -1,0 +1,51 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: var(--font-nunito);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-sans), ui-sans-serif, system-ui, sans-serif;
+}
+
+/* Custom range slider (mood level) */
+input[type="range"].mood-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 0.5rem;
+  border-radius: 9999px;
+  background: linear-gradient(
+    to right,
+    var(--color-teal-500) 0%,
+    var(--color-teal-500) var(--fill, 50%),
+    var(--color-emerald-200) var(--fill, 50%),
+    var(--color-emerald-200) 100%
+  );
+  outline: none;
+}
+
+input[type="range"].mood-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 1.5rem;
+  height: 1.5rem;
+  border-radius: 9999px;
+  background: var(--color-teal-500);
+  border: 3px solid white;
+  box-shadow: 0 2px 8px rgba(15, 118, 110, 0.4);
+  cursor: pointer;
+}
+
+input[type="range"].mood-slider::-moz-range-thumb {
+  width: 1.5rem;
+  height: 1.5rem;
+  border-radius: 9999px;
+  background: var(--color-teal-500);
+  border: 3px solid white;
+  box-shadow: 0 2px 8px rgba(15, 118, 110, 0.4);
+  cursor: pointer;
+}
